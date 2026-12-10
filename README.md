@@ -40,6 +40,7 @@
 - [A Friendly, Non-Technical Introduction to Differential Privacy](https://desfontain.es/blog/friendly-intro-to-differential-privacy.html) - Blog post series by Damien Desfontaines.
 - [Programming Differential Privacy](https://programming-dp.com/) - Online book about differential privacy, for programmers.
 - [Differential Privacy in Deep Learning](https://towardsdatascience.com/differential-privacy-in-deep-learning-cf9cc3591d28/) - Introduction to applying differential privacy to deep learning.
+- [I ❤ PETs (Differentially Private Synthetic Data Release)](https://i-love-pets.github.io/pet-patterns/dp-synthetic-data-release/) - A guide to privacy accounting, utility testing, and failure modes when releasing differentially private synthetic data.
 
 ## Read
 
